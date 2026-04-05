@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">My Profile</title>
+    
+    <!-- Social Media Preview (Open Graph & Twitter) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Vijay Kumbhare - Biodata">
+    <meta property="og:description" content="Personal Biodata - View my profile">
+    <meta property="og:image" content="https://amitgupta.github.io/profile/amit_p.jpeg">
+    <meta property="og:url" content="https://amitgupta.github.io/profile/">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vijay Kumbhare - Biodata">
+    <meta name="twitter:description" content="Personal Biodata - View my profile">
+    <meta name="twitter:image" content="https://amitgupta.github.io/profile/amit_p.jpeg">
+    
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": ""}'></script>
+</head>
+
+<body>
+    <div class="mobile-content">
+        <!-- Header with Photo -->
+        <header class="biodata-header">
+            <div class="profile-photo">
+                <img src="vijay1.jpeg" alt="Photo" id="profile-img">
+            </div>
+            <h1 id="profile-name">Your Name</h1>
+            <p class="header-subtitle" id="profile-occupation">Occupation</p>
+        </header>
+
+        <!-- Section 1: Personal Details -->
+        <section class="biodata-section">
+            <h2 class="section-title">Personal Details</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">Name</span>
+                    <span class="info-value" id="pd-name">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Caste</span>
+                    <span class="info-value" id="pd-caste">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Date of Birth</span>
+                    <span class="info-value" id="pd-dob">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Blood Group</span>
+                    <span class="info-value" id="pd-blood">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Height</span>
+                    <span class="info-value" id="pd-height">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Weight</span>
+                    <span class="info-value" id="pd-weight">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Phone</span>
+                    <span class="info-value" id="pd-phone">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Email</span>
+                    <span class="info-value" id="pd-email">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Education</span>
+                    <span class="info-value" id="pd-education">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Profession</span>
+                    <span class="info-value" id="pd-occupation">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Company</span>
+                    <span class="info-value" id="pd-company">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Annual Income</span>
+                    <span class="info-value" id="pd-income">-</span>
+                </div>
+                <div class="info-item full-width">
+                    <span class="info-label">Languages</span>
+                    <span class="info-value" id="od-languages">-</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Family Background -->
+        <section class="biodata-section">
+            <h2 class="section-title">Family Background</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="info-label">Father Name</span>
+                    <span class="info-value" id="fb-father">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Occupation</span>
+                    <span class="info-value" id="fb-father-occ">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Mother Name</span>
+                    <span class="info-value" id="fb-mother">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Occupation</span>
+                    <span class="info-value" id="fb-mother-occ">-</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Siblings</span>
+                    <span class="info-value" id="fb-siblings">-</span>
+                </div>
+                <!-- <div class="info-item">
+                    <span class="info-label">Family Type</span>
+                    <span class="info-value" id="fb-type">-</span>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Section 3: Other Details -->
+        <section class="biodata-section">
+            <h2 class="section-title">Other Details</h2>
+            
+            <!-- Dynamic Addresses -->
+            <div id="addresses-container"></div>
+
+            <div class="info-grid">
+                <!-- <div class="info-item">
+                    <span class="info-label">Languages Known</span>
+                    <span class="info-value" id="od-languages">-</span>
+                </div> -->
+                <!-- <div class="info-item">
+                    <span class="info-label">Religion</span>
+                    <span class="info-value" id="od-religion">-</span>
+                </div>
+                <div class="info-item full-width">
+                    <span class="info-label">Hobbies / Interests</span>
+                    <span class="info-value" id="od-hobbies">-</span>
+                </div>
+                <div class="info-item full-width">
+                    <span class="info-label">Partner Expectations</span>
+                    <span class="info-value" id="od-expectations">-</span>
+                </div> -->
+            </div>
+        </section>
+        </section>
+
+        <!-- Contact Buttons -->
+        <section class="contact-section">
+            <a href="#" class="contact-btn" id="btn-email">Email</a>
+            <a href="#" class="contact-btn" id="btn-phone">Call</a>
+        </section>
+
+        <!-- Image Gallery (Dynamic) -->
+        <section class="gallery" id="gallery-container">
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Vijay Kumbhare</p>
+        </footer>
+    </div>
+
+    <!-- Configuration -->
+    <script src="config.js"></script>
+
+    <!-- Apply configuration to page -->
+    <script>
+        // Update page title
+        document.getElementById('page-title').textContent = CONFIG.personal.name + ' - Biodata';
+
+        // Header
+        document.getElementById('profile-name').textContent = CONFIG.personal.name;
+        document.getElementById('profile-occupation').textContent = CONFIG.personal.occupation;
+        document.getElementById('profile-img').src = CONFIG.personal.photo;
+
+        // Personal Details
+        document.getElementById('pd-name').textContent = CONFIG.personal.name;
+        document.getElementById('pd-caste').textContent = CONFIG.personal.caste;
+        document.getElementById('pd-dob').textContent = CONFIG.personal.dateOfBirth;
+        // document.getElementById('pd-age').textContent = CONFIG.personal.age;
+        document.getElementById('pd-blood').textContent = CONFIG.personal.bloodGroup;
+        document.getElementById('pd-height').textContent = CONFIG.personal.height;
+        document.getElementById('pd-weight').textContent = CONFIG.personal.weight;
+        document.getElementById('pd-phone').textContent = CONFIG.personal.phone;
+        document.getElementById('pd-email').textContent = CONFIG.personal.email;
+        document.getElementById('pd-education').textContent = CONFIG.personal.education;
+        document.getElementById('pd-occupation').textContent = CONFIG.personal.occupation;
+        document.getElementById('pd-company').textContent = CONFIG.personal.company;
+        document.getElementById('pd-income').textContent = CONFIG.personal.annualIncome;
+
+        // Family Background
+        document.getElementById('fb-father').textContent = CONFIG.family.fatherName;
+        document.getElementById('fb-father-occ').textContent = CONFIG.family.fatherOccupation;
+        document.getElementById('fb-mother').textContent = CONFIG.family.motherName;
+        document.getElementById('fb-mother-occ').textContent = CONFIG.family.motherOccupation;
+        document.getElementById('fb-siblings').textContent = CONFIG.family.siblings.sisters + ' Sisters';
+        // document.getElementById('fb-type').textContent = CONFIG.family.familyType;
+
+        // Other Details - Addresses (Dynamic)
+        const addressesContainer = document.getElementById('addresses-container');
+        const addresses = CONFIG.other.addresses || [];
+        
+        addresses.forEach((addr, index) => {
+            if (addr.line1 || addr.city) {
+                const addrHtml = `
+                    <div class="address-card">
+                        <h3 class="subsection-title">${addr.label || 'Address ' + (index + 1)}</h3>
+                        <div class="info-grid">
+                            <div class="info-item full-width">
+                                <span class="info-value">${[addr.line1, addr.line2, addr.line3].filter(Boolean).join(', ')}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">City</span>
+                                <span class="info-value">${addr.city || '-'}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Pincode</span>
+                                <span class="info-value">${addr.pincode || '-'}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                addressesContainer.innerHTML += addrHtml;
+            }
+        });
+
+        // Other Details - Personal Info
+        document.getElementById('od-languages').textContent = CONFIG.other.languagesKnown || '-';
+        // document.getElementById('od-religion').textContent = CONFIG.other.religion || '-';
+        // document.getElementById('od-hobbies').textContent = CONFIG.other.hobbies || '-';
+        // document.getElementById('od-expectations').textContent = CONFIG.other.partnerExpectations || '-';
+
+        // Contact Buttons
+        document.getElementById('btn-email').href = 'mailto:' + CONFIG.personal.email;
+        document.getElementById('btn-phone').href = 'tel:' + CONFIG.personal.phone.replace(/\s/g, '');
+
+        // Dynamic Gallery with individual watermarks
+        const galleryContainer = document.getElementById('gallery-container');
+        const galleryImages = CONFIG.gallery || [];
+        
+        galleryImages.forEach((img, index) => {
+            const galleryHtml = `
+                <div class="image-container">
+                    <img src="${img.src}" alt="Image ${index + 1}" class="gallery-img" draggable="false">
+                    <span class="watermark">${img.watermark}</span>
+                </div>
+            `;
+            galleryContainer.innerHTML += galleryHtml;
+        });
+
+        // Footer
+        document.querySelector('footer p').textContent = '© 2026 ' + CONFIG.personal.name;
+
+        // Social Media Preview (Open Graph & Twitter)
+        if (CONFIG.socialPreview) {
+            document.title = CONFIG.socialPreview.title || CONFIG.personal.name + ' - Biodata';
+            
+            // Open Graph
+            document.querySelector('meta[property="og:title"]').content = CONFIG.socialPreview.title || CONFIG.personal.name;
+            document.querySelector('meta[property="og:description"]').content = CONFIG.socialPreview.description || 'Personal Biodata';
+            document.querySelector('meta[property="og:image"]').content = CONFIG.socialPreview.image || CONFIG.personal.photo;
+            document.querySelector('meta[property="og:url"]').content = CONFIG.socialPreview.url || window.location.href;
+            
+            // Twitter Card
+            document.querySelector('meta[name="twitter:title"]').content = CONFIG.socialPreview.title || CONFIG.personal.name;
+            document.querySelector('meta[name="twitter:description"]').content = CONFIG.socialPreview.description || 'Personal Biodata';
+            document.querySelector('meta[name="twitter:image"]').content = CONFIG.socialPreview.image || CONFIG.personal.photo;
+        }
+
+        // Cloudflare Analytics
+        if (CONFIG.cloudflareToken && !CONFIG.cloudflareToken.includes('YOUR_')) {
+            document.querySelector('script[data-cf-beacon]').setAttribute('data-cf-beacon', JSON.stringify({ token: CONFIG.cloudflareToken }));
+        }
+    </script>
+
+    <!-- Visitor Tracking Script -->
+    <script>
+        let startTime = Date.now();
+        let loggedInitial = false;
+
+        function getBrowserInfo() {
+            const ua = navigator.userAgent;
+            if (ua.indexOf('Firefox') > -1) return 'Firefox';
+            if (ua.indexOf('Chrome') > -1) return 'Chrome';
+            if (ua.indexOf('Safari') > -1) return 'Safari';
+            if (ua.indexOf('Edge') > -1) return 'Edge';
+            return 'Unknown';
+        }
+
+        function getDeviceType() {
+            const ua = navigator.userAgent;
+            if (/(tablet|ipad|playbook|silk)|(android(?!.*mobi))/i.test(ua)) return 'Tablet';
+            if (/Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/.test(ua)) return 'Mobile';
+            return 'Desktop';
+        }
+
+        async function getVisitorInfo() {
+            try {
+                const response = await fetch('https://ipapi.co/json/');
+                const data = await response.json();
+                return { ip: data.ip || 'Unknown', city: data.city || 'Unknown', country: data.country_name || 'Unknown' };
+            } catch (e) {
+                return { ip: 'Unknown', city: 'Unknown', country: 'Unknown' };
+            }
+        }
+
+        async function logVisitor(visitorData) {
+            const url = CONFIG.appsScriptUrl;
+            if (!url || url.includes('YOUR_')) return;
+
+            try {
+                await fetch(url + '?referrer=' + encodeURIComponent(visitorData.url), {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    body: JSON.stringify(visitorData)
+                });
+            } catch (e) { console.log('Log failed:', e); }
+        }
+
+        (async function() {
+            const browser = getBrowserInfo();
+            const device = getDeviceType();
+            const location = await getVisitorInfo();
+            
+            const visitorData = {
+                ip: location.ip,
+                city: location.city,
+                country: location.country,
+                device: device,
+                browser: browser,
+                timeSpent: 0,
+                url: window.location.href,
+                referrer: document.referrer || 'Direct'
+            };
+            
+            logVisitor(visitorData);
+            loggedInitial = true;
+            
+            window.addEventListener('beforeunload', () => {
+                if (loggedInitial) {
+                    visitorData.timeSpent = Math.round((Date.now() - startTime) / 1000);
+                    logVisitor(visitorData);
+                }
+            });
+        })();
+    </script>
+
+    <!-- Content Protection -->
+    <script>
+        const protection = CONFIG.imageProtection || {};
+        
+        if (protection.disableRightClick) {
+            document.addEventListener('contextmenu', e => e.preventDefault());
+        }
+        
+        if (protection.disableDrag) {
+            document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+        }
+        
+        if (protection.disableSelection) {
+            document.addEventListener('selectstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+        }
+        
+        if (protection.disableTouchHold) {
+            document.addEventListener('touchstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); }, { passive: false });
+        }
+    </script>
+</body>
+</html>
