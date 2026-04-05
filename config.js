@@ -95,8 +95,12 @@ const CONFIG = {
 
     // Gallery Images - Add individual watermark for each image
     gallery: [
-        { src: 'amit5.png', watermark: 'Vijay Kumbhare | Sept-2025' },
-        { src: 'amit6.jpg', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay01.png', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay02.png', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay03.png', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay04.png', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay05.jpg', watermark: 'Vijay Kumbhare | Sept-2025' },
+        { src: 'vijay06.jpg', watermark: 'Vijay Kumbhare | Sept-2025' },
     ],
 
     // Social Media Preview Settings (for WhatsApp, Facebook, Twitter)
@@ -104,7 +108,7 @@ const CONFIG = {
     socialPreview: {
         title: 'Vijay Kumbhare - Biodata',
         description: 'Personal Biodata - View my profile',
-        image: 'https://amitgupta.github.io/profile/amit_p1.jpeg',  // Use FULL URL for WhatsApp preview
-        url: 'https://amitgupta.github.io/profile/'
+        image: 'https://kumbharev.github.io/bio-data/vijay01.jpeg',  // Use FULL URL for WhatsApp preview
+        url: 'https://kumbharev.github.io/bio-data/'
     }
 };
